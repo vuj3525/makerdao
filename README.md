@@ -14,13 +14,10 @@ VCard是一款功能全面的虚拟信用卡服务平台，主要特点包括支
 
 VCard 官网: [https://www.51vcard.com](https://webapp.51vcard.com/#InviteRegisterPage?inviteCode=137073)
 
-注册邀请链接: https://webapp.51vcard.com/#InviteRegisterPage
-
-官方Telegram群: https://t.me/VCard_WTP
 
 ## VCard 优惠码
 
-**当前可用邀请码**：122188 / 112402 / 113888 / 114116
+**当前可用邀请码**：137073
 
 通过专属邀请码注册并成功开卡的用户，可享受首月USDT充值零网络手续费优惠，部分推广渠道还提供开卡返现$10的活动。截至2027年12月31日前，所有用户的所有虚拟卡均免收月费，这是平台当前最具吸引力的长期优惠政策。
 
